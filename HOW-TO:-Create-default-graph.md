@@ -8,7 +8,7 @@ The default OpenBioLink is a graph containing **directed high quality** edges. T
 ***
 ## Download the precreated dataset
 
-Download and extract the default graph, as well as a default split from [here](https://samwald.info/res/OpenBioLink_2020_final/HQ_DIR.zip)
+Download and extract the default graph, as well as a default split, from [here](https://samwald.info/res/OpenBioLink_2020_final/HQ_DIR.zip)
 
 ## Create it using the command line
 
