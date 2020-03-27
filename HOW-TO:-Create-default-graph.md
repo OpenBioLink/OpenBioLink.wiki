@@ -17,3 +17,13 @@ Run the application with the following command:
 `python -m openbiolink -p WORKING_DIR_PATH generate`
 
 ## Create it using the GUI
+
+![create-graph-1](https://github.com/OpenBioLink/OpenBioLink/blob/master/wiki-resources/create-graph-1.png)
+
+![create-graph-2](https://github.com/OpenBioLink/OpenBioLink/blob/master/wiki-resources/create-graph-2.png)
+
+![create-graph-3](https://github.com/OpenBioLink/OpenBioLink/blob/master/wiki-resources/create-graph-3.png)
+
+![create-graph-4](https://github.com/OpenBioLink/OpenBioLink/blob/master/wiki-resources/create-graph-4.png)
+
+![create-graph-5](https://github.com/OpenBioLink/OpenBioLink/blob/master/wiki-resources/create-graph-5.png)
