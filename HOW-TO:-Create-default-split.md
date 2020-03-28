@@ -51,6 +51,6 @@ Run the application with the following command:
 
 ***
 
-7. The working directory now contains the folder **train_test_data**, containing the created dataset.
+7. The working directory now contains the folder **train_test_data**, containing the created dataset. (For a description of the different files see [here](https://github.com/OpenBioLink/OpenBioLink#train-test-split-creation))
 
 ![split-graph-5](https://github.com/OpenBioLink/OpenBioLink/blob/master/wiki-resources/split-graph-5.png)
