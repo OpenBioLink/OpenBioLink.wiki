@@ -56,6 +56,6 @@ Run the application with the following command:
 7. The working directory now contains the following directories:
      * o_files: Containing the raw files from the various databases
      * in_files: Contains preprocessed files of the raw database files
-     * graph_files: Contains the created graph (For an explaination what the different files contain see [here](https://github.com/OpenBioLink/OpenBioLink#file-description))
+     * graph_files: Contains the created graph (For an explaination what the different files contain see [here](https://github.com/OpenBioLink/OpenBioLink#graph-generation))
 
 ![create-graph-5](https://github.com/OpenBioLink/OpenBioLink/blob/master/wiki-resources/create-graph-5.png)
