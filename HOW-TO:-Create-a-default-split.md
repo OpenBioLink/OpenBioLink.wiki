@@ -1,6 +1,10 @@
-The default OpenBioLink dataset split consist of a 90-5-5 training-test-validation set ratio. For each set a set, containing approximately the same number of negative edges, is created. There are three ways how to get it:
+The default OpenBioLink dataset split consist of a 90-5-5 training-test-validation set ratio. For each set a set, containing approximately the same number of negative edges, is created. 
 
-* [Download the precreated dataset](#download-the-precreated-dataset) 
+#### ***WARNING: Only the precreated dataset can be used for an entry in the leaderboard!***
+
+There are three ways how to get it:
+
+* [Download the precreated dataset (Recommended)](#download-the-precreated-dataset) 
 * [Create it using the command line](#create-it-using-the-command-line)
 * [Create it using the GUI](#create-it-using-the-gui)
 
